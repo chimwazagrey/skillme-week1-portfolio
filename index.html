@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,7 +13,11 @@
     <h1>Grey Chimwaza</h1>
     <p>Junior Web Developer</p>
 
-    <nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav id="mainNav">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -36,34 +40,22 @@
              width="200">
 
         <p>Hello! I'm Grey Chimwaza, a Junior Web Developer passionate about creating useful, accessible and user-friendly digital experiences.</p>
+
         <p>I enjoy transforming ideas into websites and continuously improving my programming skills through practical projects and hands-on learning.</p>
+
         <p>I'm currently developing my knowledge of HTML, CSS, JavaScript and Python, with a strong interest in building solutions that make information and services more accessible.</p>
     </section>
 
     <section id="projects">
         <h2>My Projects</h2>
 
-        <div class="project-container">
+        <div class="filter-buttons">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="HTML">HTML/CSS</button>
+            <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+        </div>
 
-            <div class="project-card">
-                <h3>Personal Developer Portfolio</h3>
-                <p>A professional website showcasing my background, technical skills, projects and development journey.</p>
-                <a href="#">View Project</a>
-            </div>
-
-            <div class="project-card">
-                <h3>Rapids Adventures</h3>
-                <p>A responsive website designed to present rafting adventures, activities and business information.</p>
-                <a href="#">View Project</a>
-            </div>
-
-            <div class="project-card">
-                <h3>Student Support Information Website</h3>
-                <p>A planned digital platform designed to make university, education and employment information easier to access.</p>
-                <p><strong>Status:</strong> Planned</p>
-                <a href="#">View Project</a>
-            </div>
-
+        <div class="project-container" id="projectContainer">
         </div>
     </section>
 
@@ -85,6 +77,8 @@
 <footer>
     <p>&copy; 2026 Grey Chimwaza. All rights reserved.</p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

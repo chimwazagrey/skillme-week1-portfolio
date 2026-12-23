@@ -1,48 +1,40 @@
 
-# Grey Chimwaza - Personal Portfolio
+# Grey Chimwaza - Personal Developer Portfolio
 
 ## About the Project
 
-This is my personal portfolio website, developed as part of the SkillMe 4-week Web Development Internship.
+This is my personal developer portfolio website. It showcases my background, development skills and projects.
 
-The website introduces me, presents my projects, and provides ways to contact me.
+The website was developed and improved as part of the SkillMe Web Development Internship.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
-- Flexbox
+- JavaScript
+- Git
+- GitHub
 
-## Website Sections
+## Week 2 Features
 
-- Home
-- About Me
-- My Projects
-- Contact Me
-
-## Features
-
-- Clean and simple design
-- Profile photograph
-- Three project cards
-- Navigation links
-- CSS hover effects
+- Responsive layout for mobile and desktop screens.
+- Mobile hamburger navigation menu.
+- JavaScript project data stored in an array of objects.
+- Dynamically generated project cards.
+- Project filtering by category.
+- CSS media queries.
 
 ## Project Structure
 
-```text
-skillme-week1/
-├── index.html
-├── style.css
-├── README.md
-└── images/
-    └── Grey.png
-```
+- index.html - Website structure.
+- style.css - Website design and responsive layout.
+- script.js - Mobile menu, project rendering and filtering.
+- images/ - Website images.
 
 ## Author
 
 Grey Chimwaza
 
-Junior Web Developer
+GitHub: https://github.com/chimwazagrey
 
-Location: Malawi
+LinkedIn: https://www.linkedin.com/in/grey-chimwaza-a0b474409
