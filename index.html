@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,6 +16,9 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
         ☰
     </button>
+
+    <!-- Dark Mode Button -->
+    <button id="themeToggle">Switch to Dark Mode</button>
 
     <nav id="mainNav">
         <a href="#home">Home</a>
@@ -55,6 +59,13 @@
         </div>
 
         <div class="project-container" id="projectContainer"></div>
+    </section>
+
+    <!-- GitHub Repositories Section -->
+    <section id="github-repos">
+        <h2>My GitHub Repositories</h2>
+        <p id="repoStatus">Loading repositories...</p>
+        <div class="repo-container" id="repoContainer"></div>
     </section>
 
     <section id="contact">
